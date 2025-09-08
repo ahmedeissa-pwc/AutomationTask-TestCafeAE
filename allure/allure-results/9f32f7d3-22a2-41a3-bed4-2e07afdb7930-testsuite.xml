@@ -1,0 +1,23 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1757288190957' stop='1757288190957'>
+    <name>Automation Task Test Cases</name>
+    <title>Automation Task Test Cases</title>
+    <test-cases>
+        <test-case start='1757288190957' status='passed' stop='1757288228370'>
+            <name>Test Case 2: Login User with correct email and password [E2E sign Up then Login then Delete]</name>
+            <title>Test Case 2: Login User with correct email and password [E2E sign Up then Login then Delete]</title>
+            <labels>
+                <label name='severity' value='undefined'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='User Agent' value='Chrome 139.0.0.0 / Windows 11'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>This test has been passed.</message>
+                <stack-trace>no error</stack-trace>
+            </failure>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
